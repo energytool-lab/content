@@ -6,7 +6,7 @@
 # Voraussetzung: Das Paket energieberatungstool-backend gibt diesem Repository Lesezugriff
 # (Paket-Einstellungen → Manage Actions access).
 # Runner: Repository-Variable RUNNER_LABELS (JSON-Liste), ohne sie der selbst gehostete Runner wie im Tool.
-# Ratgeber-Artikel prüft der Befehl noch nicht; das kommt mit energytool-lab/energieberatungstool#1203 (Teil c).
+# Ratgeber-Artikel prüft derselbe Befehl mit --ratgeber (Regeln wie im Frontend, energytool-lab/energieberatungstool#1217).
 name: Validate
 
 on:
@@ -38,9 +38,10 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Katalog mit den Loadern des Tools prüfen
+      - name: Katalog und Ratgeber mit den Regeln des Tools prüfen
         run: |
           docker pull --quiet "$TOOL_IMAGE"
           docker run --rm --network none \
             -v "$GITHUB_WORKSPACE/catalog:/content/catalog:ro" \
-            "$TOOL_IMAGE" python -m src.content.validate /content/catalog
+            -v "$GITHUB_WORKSPACE/ratgeber:/content/ratgeber:ro" \
+            "$TOOL_IMAGE" python -m src.content.validate /content/catalog --ratgeber /content/ratgeber

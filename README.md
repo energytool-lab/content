@@ -25,14 +25,14 @@ energytool-lab/energieberatungstool#1204 angepasst.
 ## Ändern
 
 1. Branch `<name>/<thema>` von `origin/main`, Änderung, Pull Request auf `main`.
-2. Die CI (`Validate`) prüft den Katalog mit dem Prüfbefehl des Tools. Rot heißt: nicht mergen.
+2. Die CI (`Validate`) prüft Katalog und Ratgeber mit dem Prüfbefehl des Tools. Rot heißt: nicht mergen.
 3. Mergen darf das Kernteam (Paul, Tobi, Michi, Felix), erst nach grüner CI.
 4. Nach dem Merge legt `Release` das Bundle an; das Tool übernimmt es beim nächsten Abruf. Fehlt das Bundle (Lauf übersprungen
    oder ausgefallen): Actions → Release → Run workflow auf `main`; das baut es für den Kopf von `main`, wenn Validate dafür grün war.
 
-Lokal prüfen (im Tool-Repo, Backend-venv): `cd backend && python -m src.content.validate <pfad>/content/catalog`.
+Lokal prüfen (im Tool-Repo, Backend-venv): `cd backend && python -m src.content.validate <pfad>/content/catalog --ratgeber <pfad>/content/ratgeber`.
 
-Ratgeber-Artikel prüft die CI noch nicht; das kommt mit energytool-lab/energieberatungstool#1203 (Teil c).
+Die CI prüft auch die Ratgeber-Artikel (`--ratgeber`, Regeln aus `ratgeber/README.md`, energytool-lab/energieberatungstool#1217).
 
 ## Bundle
 
