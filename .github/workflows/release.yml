@@ -1,0 +1,63 @@
+# Macht aus jedem grünen Stand von main genau ein Bundle (energytool-lab/energieberatungstool#1202, Entscheidung in #1201
+# vom 2026-12-01: GitHub-Release-Asset statt GHCR). Läuft nur nach grünem Validate eines Pushes auf main (workflow_run);
+# ein roter Stand bekommt kein Release.
+# Release-Tag content-<SHA>, Asset content-bundle.tar.gz (catalog/, ratgeber/, bundle.json) und dessen SHA-256.
+# „Latest“ ist der Zeiger auf den neuesten grünen Stand: Das Tool liest /releases/latest. Ein Lauf für einen Stand, der
+# nicht mehr Kopf von main ist, legt sein Release an, ohne Latest zu werden, damit ein älterer Lauf keinen neueren
+# überschreibt.
+# Das Archiv ist reproduzierbar (Reihenfolge, Zeitstempel des Commits, keine Besitzer, gzip ohne Name und Zeit), damit
+# derselbe Commit dieselbe Prüfsumme hat.
+# Quelle (abgerufen 2026-12-01): https://docs.github.com/en/rest/releases/releases#get-the-latest-release
+name: Release
+
+on:
+  workflow_run:
+    workflows: [Validate]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-main
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    if: >-
+      github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.event == 'push'
+      && github.event.workflow_run.head_branch == 'main'
+    runs-on: ${{ fromJSON(vars.RUNNER_LABELS || '["self-hosted","linux","energy-ci"]') }}
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          persist-credentials: false
+      - name: Bundle bauen
+        run: |
+          set -euo pipefail
+          commit_time="$(git show -s --format=%cI "$SHA")"
+          printf '{"commit": "%s", "committed_at": "%s"}\n' "$SHA" "$commit_time" > bundle.json
+          tar --sort=name --mtime="$commit_time" --owner=0 --group=0 --numeric-owner \
+            -cf - catalog ratgeber bundle.json | gzip -n > content-bundle.tar.gz
+          sha256sum content-bundle.tar.gz > content-bundle.tar.gz.sha256
+      - name: Release anlegen
+        run: |
+          set -euo pipefail
+          tag="content-$SHA"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "Release $tag gibt es schon."
+            exit 0
+          fi
+          head_of_main="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          latest=false
+          if [ "$head_of_main" = "$SHA" ]; then latest=true; fi
+          gh release create "$tag" content-bundle.tar.gz content-bundle.tar.gz.sha256 \
+            --repo "$GITHUB_REPOSITORY" --target "$SHA" --title "$tag" \
+            --notes "Inhalte von main, Commit $SHA (Validate grün)." --latest="$latest"
