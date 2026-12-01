@@ -1,0 +1,46 @@
+# Prüft jeden Pull Request und jeden Push auf main mit dem Prüfbefehl des Tools, damit die Regeln nur an einer Stelle
+# stehen (energytool-lab/energieberatungstool#1201, #1202): `python -m src.content.validate <ordner>` im Backend-Image aus
+# GHCR (energytool-lab/energieberatungstool#1183, Prüfbefehl aus #1209). Nur ein grüner Lauf auf main wird zum Bundle
+# (release.yml).
+# Das Image :main ist der Stand von main des Tools: ändert das Tool die Regeln, prüft diese CI ab dem nächsten Lauf danach.
+# Voraussetzung: Das Paket energieberatungstool-backend gibt diesem Repository Lesezugriff
+# (Paket-Einstellungen → Manage Actions access).
+# Runner: Repository-Variable RUNNER_LABELS (JSON-Liste), ohne sie der selbst gehostete Runner wie im Tool.
+# Ratgeber-Artikel prüft der Befehl noch nicht; das kommt mit energytool-lab/energieberatungstool#1203 (Teil c).
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  TOOL_IMAGE: ghcr.io/energytool-lab/energieberatungstool-backend:main
+
+jobs:
+  catalog:
+    runs-on: ${{ fromJSON(vars.RUNNER_LABELS || '["self-hosted","linux","energy-ci"]') }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Katalog mit den Loadern des Tools prüfen
+        run: |
+          docker pull --quiet "$TOOL_IMAGE"
+          docker run --rm --network none \
+            -v "$GITHUB_WORKSPACE/catalog:/content/catalog:ro" \
+            "$TOOL_IMAGE" python -m src.content.validate /content/catalog
