@@ -15,9 +15,13 @@ on:
     workflows: [Validate]
     types: [completed]
     branches: [main]
+  # Von Hand (Actions → Release → Run workflow, Branch main): baut das Bundle für den Kopf von main, wenn Validate für genau diesen
+  # Commit grün war; z. B. wenn der automatische Lauf übersprungen wurde oder ausgefallen ist.
+  workflow_dispatch:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: release-main
@@ -26,18 +30,28 @@ concurrency:
 jobs:
   bundle:
     if: >-
-      github.event.workflow_run.conclusion == 'success'
-      && github.event.workflow_run.event == 'push'
-      && github.event.workflow_run.head_branch == 'main'
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+      || (github.event.workflow_run.conclusion == 'success'
+          && github.event.workflow_run.event == 'push'
+          && github.event.workflow_run.head_branch == 'main')
     runs-on: ${{ fromJSON(vars.RUNNER_LABELS || '["self-hosted","linux","energy-ci"]') }}
     timeout-minutes: 10
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      SHA: ${{ github.event.workflow_run.head_sha }}
+      SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
     steps:
+      - name: Validate für diesen Commit grün (nur beim Start von Hand)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          set -euo pipefail
+          green="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/validate.yml/runs?head_sha=$SHA&event=push&status=success" --jq .total_count)"
+          if [ "$green" -lt 1 ]; then
+            echo "Für $SHA gibt es keinen grünen Validate-Lauf auf main; kein Bundle." >&2
+            exit 1
+          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+          ref: ${{ env.SHA }}
           persist-credentials: false
       - name: Bundle bauen
         run: |
