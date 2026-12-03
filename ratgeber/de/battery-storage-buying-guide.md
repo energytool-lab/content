@@ -3,7 +3,7 @@ title: Worauf Sie beim Speicherkauf achten
 description: Nutzbare Kapazität, Leistung, Leerlauf und vor allem die Garantie: Diese Punkte sollten Sie in jedem Angebot vergleichen.
 slug: battery-storage-buying-guide
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 author: Eneriqon
 sources:
   - HTW Berlin und aquu: Stromspeicher-Inspektion 2026, Kapitel 4 „Analyse der Garantiebedingungen“ (S. 46–53), Zusammenfassung (S. 5–6), Stand-by (S. 26, Bild 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), abgerufen 2026-11-26
@@ -13,6 +13,11 @@ cta:
   label: Speichergrößen vergleichen
 ---
 Ein Speicher hebt Solarstrom vom Mittag für den Abend auf. Angebote sehen auf den ersten Blick ähnlich aus. Die Unterschiede stecken oft in den Datenblättern und im Kleingedruckten der Garantie.
+
+::: diagram
+type: solar-day
+caption: Mittags lädt der Speicher, abends gibt er den Strom ans Haus ab.
+:::
 
 ## Die nutzbare Kapazität zählt
 
@@ -24,7 +29,19 @@ Neben der Größe in kWh zählt die Leistung in kW. Laufen abends Herd, Wasserko
 
 ## Effizienz und Strom im Leerlauf
 
-Beim Laden und Entladen geht etwas Strom verloren. Gute Systeme verlieren deutlich weniger als schwache. Auch ein leerer Speicher braucht Strom für seine Steuerung. Im Einfamilienhaus steht ein Speicher viele Stunden im Jahr leer, deshalb zählt dieser Verbrauch im Leerlauf. Die Unterschiede sind groß: Die Geräte der Studie brauchten im Leerlauf zwischen 4 und 64 Watt. Effizienz ist wichtig, aber nicht das einzige Merkmal: Schauen Sie auch auf die Garantie.
+Beim Laden und Entladen geht etwas Strom verloren. Gute Systeme verlieren deutlich weniger als schwache. Auch ein leerer Speicher braucht Strom für seine Steuerung. Im Einfamilienhaus steht ein Speicher viele Stunden im Jahr leer, deshalb zählt dieser Verbrauch im Leerlauf. Die Unterschiede sind groß: Die Geräte der Studie brauchten im Leerlauf zwischen 4 und 64 Watt.
+
+::: diagram
+type: bars
+title: Strom im Leerlauf
+unit: W
+values:
+  - Niedrigster Wert der Studie: 4
+  - Höchster Wert der Studie: 64
+caption: Spanne der Geräte in der Stromspeicher-Inspektion 2026 der HTW Berlin (S. 26)
+:::
+
+Effizienz ist wichtig, aber nicht das einzige Merkmal: Schauen Sie auch auf die Garantie.
 
 ## Garantie: ein Blick ins Kleingedruckte
 
