@@ -3,10 +3,10 @@ title: Worauf Sie beim Speicherkauf achten
 description: Nutzbare Kapazität, Leistung, Leerlauf und vor allem die Garantie: Diese Punkte sollten Sie in jedem Angebot vergleichen.
 slug: battery-storage-buying-guide
 date: 2026-11-26
-updated: 2026-12-03
+updated: 2026-12-04
 author: Eneriqon
 sources:
-  - HTW Berlin und aquu: Stromspeicher-Inspektion 2026, Kapitel 4 „Analyse der Garantiebedingungen“ (S. 46–53), Zusammenfassung (S. 5–6), Stand-by (S. 26, Bild 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), abgerufen 2026-11-26
+  - HTW Berlin und aquu: Stromspeicher-Inspektion 2026, Kapitel 4 „Analyse der Garantiebedingungen“ (S. 46–53), Zusammenfassung (S. 4–6), nutzbare Kapazität und Nennkapazität (S. 15–16), Nennleistung und System Performance Index (S. 6, 10), Stand-by (S. 26, Bild 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), abgerufen 2026-11-26
   - Eneriqon, Rechenweg Speicher: nutzbare Kapazität aus dem Produktkatalog
 cta:
   module: storage
@@ -21,15 +21,15 @@ caption: Mittags lädt der Speicher, abends gibt er den Strom ans Haus ab.
 
 ## Die nutzbare Kapazität zählt
 
-Datenblätter nennen oft zwei Werte für die Größe. Entscheidend ist die nutzbare Kapazität: So viel Strom gibt der Speicher wirklich ab. Auch die Garantie kann sich auf den einen oder den anderen Wert beziehen. Vergleichen Sie Angebote deshalb immer mit der nutzbaren Kapazität. Wir rechnen ebenfalls damit.
+Datenblätter nennen oft zwei Werte für die Größe: die „Nennkapazität“ und die „nutzbare Kapazität“. Entscheidend ist die nutzbare Kapazität: So viel Strom gibt der Speicher wirklich ab. Manche Datenblätter nennen nur die Nennkapazität und die „Entladetiefe“ in Prozent. Dann ergibt Nennkapazität mal Entladetiefe die nutzbare Kapazität. Auch die Garantie kann sich auf den einen oder den anderen Wert beziehen. Vergleichen Sie Angebote deshalb immer mit der nutzbaren Kapazität. Wir rechnen ebenfalls damit.
 
 ## Leistung: wie schnell der Speicher lädt und abgibt
 
-Neben der Größe in kWh zählt die Leistung in kW. Laufen abends Herd, Wasserkocher und Waschmaschine gleichzeitig, braucht das Haus kurz viel Strom. Schafft der Speicher das nicht, kommt der Rest aus dem Netz.
+Neben der Größe in kWh zählt die Leistung in kW. Vergleichen Sie dazu die „Nennleistung“ im Datenblatt. Laufen abends Herd, Wasserkocher und Waschmaschine gleichzeitig, braucht das Haus kurz viel Strom. Schafft der Speicher das nicht, kommt der Rest aus dem Netz.
 
 ## Effizienz und Strom im Leerlauf
 
-Beim Laden und Entladen geht etwas Strom verloren. Gute Systeme verlieren deutlich weniger als schwache. Auch ein leerer Speicher braucht Strom für seine Steuerung. Im Einfamilienhaus steht ein Speicher viele Stunden im Jahr leer, deshalb zählt dieser Verbrauch im Leerlauf. Die Unterschiede sind groß: Die Geräte der Studie brauchten im Leerlauf zwischen 4 und 64 Watt.
+Beim Laden und Entladen geht etwas Strom verloren. Gute Systeme verlieren deutlich weniger als schwache. Die Stromspeicher-Inspektion der HTW Berlin vergleicht die Effizienz von 12 Geräten mit ihrem „System Performance Index“ (SPI). Auch ein leerer Speicher braucht Strom für seine Steuerung. Im Einfamilienhaus steht ein Speicher viele Stunden im Jahr leer, deshalb zählt dieser Verbrauch im Leerlauf. Die Unterschiede sind groß: Die Geräte der Studie brauchten im Leerlauf zwischen 4 und 64 Watt.
 
 ::: diagram
 type: bars
@@ -58,4 +58,13 @@ Die Garantie des Herstellers ist eine freiwillige Leistung. Sie gilt zusätzlich
 
 ## Die passende Größe
 
-Größer ist nicht automatisch besser. Ein Speicher, der selten voll wird, bringt wenig. Welche Größe zu Ihrem Haus passt, sehen Sie unter „Speicher geplant“. Wir zeigen dort immer auch die Variante ohne Speicher.
+Größer ist nicht automatisch besser. Ein Speicher, der selten voll wird, bringt wenig. Welche Größe zu Ihrem Haus passt, sehen Sie im Rechner unter [„Speicher geplant“](/check). Wir zeigen dort immer auch die Variante ohne Speicher.
+
+## Das vergleichen Sie in jedem Angebot
+
+- **Nutzbare Kapazität** in kWh, nicht die Nennkapazität.
+- **Nennleistung** in kW: Reicht sie für die Spitzen am Abend?
+- **Strom im Leerlauf** in Watt und den SPI aus der Stromspeicher-Inspektion, wenn das Gerät dort steht.
+- **Leistungsgarantie**: wie viel Prozent der Kapazität am Ende garantiert sind und ob eine Grenze für die Strommenge gilt.
+- **Pflichten**: Registrieren, Updates, Internet, Frist für Schadensmeldungen.
+- **Erweitern**: ob später neue Module dazukommen dürfen, ohne dass die Garantie entfällt.
