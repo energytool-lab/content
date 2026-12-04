@@ -3,7 +3,7 @@ title: What to look for when buying a battery storage
 description: Usable capacity, power, standby consumption and above all the warranty: these are the points to compare in every offer.
 slug: battery-storage-buying-guide
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 author: Eneriqon
 sources:
   - HTW Berlin and aquu: Stromspeicher-Inspektion 2026 (storage inspection 2026, in German), chapter 4 "Analyse der Garantiebedingungen" (analysis of the warranty terms, pp. 46–53), summary (pp. 5–6), standby (p. 26, figure 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), retrieved 2026-11-26
@@ -13,6 +13,11 @@ cta:
   label: Compare storage sizes
 ---
 A battery storage keeps solar power from midday for the evening. At first glance, offers look similar. The differences are often hidden in the data sheets and in the small print of the warranty.
+
+::: diagram
+type: solar-day
+caption: At midday the storage charges, in the evening it supplies the house.
+:::
 
 ## The usable capacity counts
 
@@ -24,7 +29,19 @@ Besides the size in kWh, the power in kW counts. If the cooker, kettle and washi
 
 ## Efficiency and standby consumption
 
-Some electricity is lost when charging and discharging. Good systems lose clearly less than weak ones. Even an empty storage needs electricity for its control system. In a single-family house, a storage stands empty for many hours of the year, which is why this standby consumption matters. The differences are large: the devices in the study used between 4 and 64 watts on standby. Efficiency is important, but it is not the only feature: also look at the warranty.
+Some electricity is lost when charging and discharging. Good systems lose clearly less than weak ones. Even an empty storage needs electricity for its control system. In a single-family house, a storage stands empty for many hours of the year, which is why this standby consumption matters. The differences are large: the devices in the study used between 4 and 64 watts on standby.
+
+::: diagram
+type: bars
+title: Standby consumption
+unit: W
+values:
+  - Lowest value in the study: 4
+  - Highest value in the study: 64
+caption: Range of the devices in the HTW Berlin storage inspection 2026 (p. 26)
+:::
+
+Efficiency is important, but it is not the only feature: also look at the warranty.
 
 ## Warranty: a look at the small print
 
