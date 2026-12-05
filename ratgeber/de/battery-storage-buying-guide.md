@@ -6,7 +6,7 @@ date: 2026-11-26
 updated: 2026-12-04
 author: Eneriqon
 sources:
-  - HTW Berlin und aquu: Stromspeicher-Inspektion 2026, Kapitel 4 „Analyse der Garantiebedingungen“ (S. 46–53), Zusammenfassung (S. 4–6), nutzbare Kapazität und Nennkapazität (S. 15–16), Nennleistung und System Performance Index (S. 6, 10), Stand-by (S. 26, Bild 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), abgerufen 2026-11-26
+  - HTW Berlin und aquu: Stromspeicher-Inspektion 2026, Kapitel 4 „Analyse der Garantiebedingungen“ (S. 46–53), Zusammenfassung (S. 4–6), Dauer der Garantie (S. 14), nutzbare Kapazität und Nennkapazität (S. 15–16), Nennleistung und System Performance Index (S. 6, 10), Stand-by (S. 26, Bild 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), abgerufen 2026-11-26
   - Eneriqon, Rechenweg Speicher: nutzbare Kapazität aus dem Produktkatalog
 cta:
   module: storage
@@ -45,7 +45,15 @@ Effizienz ist wichtig, aber nicht das einzige Merkmal: Schauen Sie auch auf die 
 
 ## Garantie: ein Blick ins Kleingedruckte
 
-Die Garantie des Herstellers ist eine freiwillige Leistung. Sie gilt zusätzlich zur gesetzlichen Gewährleistung des Verkäufers. Für den Speicher gibt es meist zwei Teile: eine Produktgarantie gegen Defekte und eine Leistungsgarantie für die Kapazität. Diese Fragen helfen beim Vergleich:
+Die Garantie des Herstellers ist eine freiwillige Leistung. Sie gilt zusätzlich zur gesetzlichen Gewährleistung des Verkäufers. Für den Speicher gibt es meist zwei Teile: eine Produktgarantie gegen Defekte und eine Leistungsgarantie für die Kapazität.
+
+::: diagram
+type: warranty
+offers: 60, 80
+caption: Beispiel mit zwei Angeboten. Die Hersteller sagen 60 bis 85 % zu, die Leistungsgarantie läuft meist 10 Jahre.
+:::
+
+Diese Fragen helfen beim Vergleich:
 
 - **Wie viel Kapazität ist garantiert?** Die Leistungsgarantie nennt, wie viel Kapazität am Ende mindestens übrig sein soll. Die Hersteller garantieren zwischen 60 und 85 % des Anfangswerts. Je höher dieser Wert, desto besser für Sie.
 - **Gibt es eine Grenze für die Strommenge?** Manche Hersteller begrenzen, wie viel Strom der Speicher in der Garantiezeit abgeben darf. Ist diese Menge früher erreicht, endet die Leistungsgarantie früher.

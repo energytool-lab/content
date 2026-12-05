@@ -6,7 +6,7 @@ date: 2026-11-26
 updated: 2026-12-04
 author: Eneriqon
 sources:
-  - HTW Berlin and aquu: Stromspeicher-Inspektion 2026 (storage inspection 2026, in German), chapter 4 "Analyse der Garantiebedingungen" (analysis of the warranty terms, pp. 46–53), summary (pp. 4–6), usable and nominal capacity (pp. 15–16), rated power and System Performance Index (pp. 6, 10), standby (p. 26, figure 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), retrieved 2026-11-26
+  - HTW Berlin and aquu: Stromspeicher-Inspektion 2026 (storage inspection 2026, in German), chapter 4 "Analyse der Garantiebedingungen" (analysis of the warranty terms, pp. 46–53), summary (pp. 4–6), warranty duration (p. 14), usable and nominal capacity (pp. 15–16), rated power and System Performance Index (pp. 6, 10), standby (p. 26, figure 24), [PDF](https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf), retrieved 2026-11-26
   - Eneriqon, calculation method for storage: usable capacity from the product catalog
 cta:
   module: storage
@@ -45,7 +45,15 @@ Efficiency is important, but it is not the only feature: also look at the warran
 
 ## Warranty: a look at the small print
 
-The manufacturer's warranty is voluntary. It applies in addition to the seller's statutory warranty. For the storage there are usually two parts: a product warranty against defects and a performance warranty for the capacity. These questions help with the comparison:
+The manufacturer's warranty is voluntary. It applies in addition to the seller's statutory warranty. For the storage there are usually two parts: a product warranty against defects and a performance warranty for the capacity.
+
+::: diagram
+type: warranty
+offers: 60, 80
+caption: Example with two offers. Manufacturers guarantee 60 to 85 %, and the performance warranty usually runs for 10 years.
+:::
+
+These questions help with the comparison:
 
 - **How much capacity is guaranteed?** The performance warranty states how much capacity should be left at the end at the least. Manufacturers guarantee between 60 and 85 % of the initial value. The higher this value, the better for you.
 - **Is there a limit on the amount of electricity?** Some manufacturers limit how much electricity the storage may release during the warranty period. If this amount is reached earlier, the performance warranty ends earlier.
