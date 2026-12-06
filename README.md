@@ -16,6 +16,7 @@ Ein gemergter, geprüfter Stand ist nach wenigen Minuten im Tool, ohne Build und
 | Ordner | Inhalt | Regeln |
 |---|---|---|
 | `catalog/` | Produkte und Kosten als CSV, `catalog_meta.json` (Dateien, Prüfsummen, erlaubte Hersteller, Stand) | `catalog/auswahlkriterien.md`; geprüft von den Loadern des Tools |
+| `catalog/hersteller.csv` | Herstellerliste: Seiten und Shop-Domains je Hersteller, Quelle der Domains für die Recherche-Läufe; gerechnet wird mit ihr nicht | Namen aus `allowed_manufacturers`; geprüft vom Prüfbefehl des Tools, wenn die Datei da ist |
 | `ratgeber/de`, `ratgeber/en` | Ratgeber-Artikel als Markdown | `ratgeber/README.md` |
 
 Beide Ordner kamen am 2026-12-01 Byte für Byte vom Tool-Repo (`backend/data/catalog/`, `frontend/content/ratgeber/`,
