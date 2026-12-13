@@ -3,7 +3,7 @@ title: How do I find a suitable electricity tariff?
 description: What an electricity tariff consists of, when a dynamic tariff fits and what to look for when comparing.
 slug: electricity-tariff-guide
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-12
 author: Eneriqon
 sources:
   - Bundesnetzagentur (Federal Network Agency): Dynamische Stromtarife (dynamic electricity tariffs, in German), [page](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html), retrieved 2026-11-28
@@ -17,6 +17,7 @@ sources:
   - Bundesnetzagentur: Preisbestandteile und Tarife (price components and tariffs, in German; prices as of 2025-04-01), [page](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html), retrieved 2026-11-28
   - Bundesnetzagentur: Vertragsabschluss (conclusion of a contract, in German), [page](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/vertragsabschluss_table.html), retrieved 2026-11-28
   - Bundesnetzagentur: Nutzung, Förderung, Verantwortung (use, support, responsibility; solar systems, in German; cites § 19 para. 1 and § 26 EEG), [page](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Nutzung_table.html), retrieved 2026-11-28
+  - BDEW: Strompreisanalyse Oktober 2026 (electricity price analysis, in German; data as of 10/2026), p. 8 "Strompreis für Haushalte als Jahreswerte": 2026 on average 37.3 ct/kWh, of which 15.4 procurement and sales, 9.2 grid fees, 12.6 taxes, charges and levies (3,500 kWh a year, base fee included pro rata, new-customer tariffs only), [PDF](https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf), retrieved 2026-12-12
 cta:
   module: dynamicTariff
   label: Check a dynamic electricity tariff
@@ -27,6 +28,19 @@ You find a suitable electricity tariff when you know what it consists of and how
 
 An electricity tariff usually consists of two prices. The price per kilowatt hour (energy price) applies to every kWh you use. The base fee is a fixed amount and does not depend on your consumption. Usually the price per kilowatt hour determines the amount of the bill.
 
+On average, new electricity contracts for households using 3,500 kWh a year cost 37.3 cents per kilowatt hour in 2026, with the base fee included pro rata. This price consists of three parts:
+
+::: diagram
+type: bars
+title: What 37.3 cents per kilowatt hour consist of
+unit: ct/kWh
+values:
+  - Procurement and sales: 15.4
+  - Grid fee: 9.2
+  - Taxes, charges and levies: 12.6
+caption: Average of new contracts for households using 3,500 kWh a year in 2026, rounded (the parts add up to 37.2 cents). BDEW electricity price analysis October 2026, p. 8.
+:::
+
 ## Fixed or dynamic electricity tariff
 
 With a dynamic electricity tariff, the price per kilowatt hour follows the electricity exchange price. It can change several times a day. When the exchange price rises, your price rises too. A fixed tariff is the counterpart: its price does not follow the exchange price.
@@ -36,6 +50,11 @@ Since 1 January 2025, all electricity suppliers must offer a dynamic tariff (§ 
 ## Who a dynamic electricity tariff suits
 
 That depends on how much consumption you can shift to cheap hours. This works, for example, when charging an EV, with a heat pump and with a battery storage. If you have little household electricity and no consumption to shift (no EV, no heat pump, no battery storage), the savings potential is low.
+
+::: diagram
+type: price-day
+caption: The price of the dynamic tariff follows the exchange electricity price. If you shift consumption to cheap hours, you can save.
+:::
 
 These risks come with it:
 
@@ -78,4 +97,4 @@ The grid operator pays the feed-in tariff for solar power, in monthly advance pa
 
 ## Laws change
 
-The information comes from the sources below, as of 28 November 2026. The Bundesnetzagentur names the current rules and amounts. Whether a dynamic tariff suits your house, you can check with us.
+The information comes from the sources below, as of 12 December 2026. The Bundesnetzagentur names the current rules and amounts. Whether a dynamic tariff suits your house, you can check with us.

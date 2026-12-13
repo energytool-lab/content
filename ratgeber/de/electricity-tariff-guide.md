@@ -3,7 +3,7 @@ title: Wie finde ich einen passenden Stromtarif?
 description: Aus welchen Teilen ein Stromtarif besteht, wann ein dynamischer Tarif passt und worauf Sie beim Vergleich achten.
 slug: electricity-tariff-guide
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-12
 author: Eneriqon
 sources:
   - Bundesnetzagentur: Dynamische Stromtarife, [Seite](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html), abgerufen 2026-11-28
@@ -17,6 +17,7 @@ sources:
   - Bundesnetzagentur: Preisbestandteile und Tarife (Preisstand 01.04.2025), [Seite](https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Tarife-table.html), abgerufen 2026-11-28
   - Bundesnetzagentur: Vertragsabschluss, [Seite](https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/vertragsabschluss_table.html), abgerufen 2026-11-28
   - Bundesnetzagentur: Nutzung, Förderung, Verantwortung (Solaranlagen; nennt § 19 Abs. 1 und § 26 EEG), [Seite](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Nutzung_table.html), abgerufen 2026-11-28
+  - BDEW: Strompreisanalyse Oktober 2026 (Datenstand 10/2026), S. 8 „Strompreis für Haushalte als Jahreswerte“: 2026 im Durchschnitt 37,3 ct/kWh, davon 15,4 Beschaffung und Vertrieb, 9,2 Netzentgelte, 12,6 Steuern, Abgaben, Umlagen (3.500 kWh im Jahr, Grundpreis anteilig enthalten, nur Neukundentarife), [PDF](https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_102026_1.pdf), abgerufen 2026-12-12
 cta:
   module: dynamicTariff
   label: Dynamischen Stromtarif prüfen
@@ -27,6 +28,19 @@ Einen passenden Stromtarif finden Sie, wenn Sie wissen, aus welchen Teilen er be
 
 Ein Stromtarif besteht meist aus zwei Preisen. Der Preis pro Kilowattstunde (Arbeitspreis) gilt für jede kWh, die Sie verbrauchen. Der Grundpreis ist ein fester Betrag und hängt nicht vom Verbrauch ab. Meist bestimmt der Preis pro Kilowattstunde die Höhe der Rechnung.
 
+Im Durchschnitt kosteten neue Stromverträge für Haushalte mit 3.500 kWh im Jahr 2026 37,3 Cent pro Kilowattstunde, der Grundpreis anteilig eingerechnet. Dieser Preis besteht aus drei Teilen:
+
+::: diagram
+type: bars
+title: Woraus 37,3 Cent pro Kilowattstunde bestehen
+unit: ct/kWh
+values:
+  - Beschaffung und Vertrieb: 15.4
+  - Netzentgelt: 9.2
+  - Steuern, Abgaben und Umlagen: 12.6
+caption: Durchschnitt neuer Verträge für Haushalte mit 3.500 kWh im Jahr 2026, gerundet (die Teile ergeben 37,2 Cent). BDEW-Strompreisanalyse Oktober 2026, S. 8.
+:::
+
 ## Fester oder dynamischer Stromtarif
 
 Beim dynamischen Stromtarif folgt der Preis pro Kilowattstunde dem Börsenstrompreis. Er kann sich mehrmals am Tag ändern. Steigt der Börsenpreis, steigt auch Ihr Preis. Ein fester Tarif ist das Gegenstück: Sein Preis folgt nicht dem Börsenpreis.
@@ -36,6 +50,11 @@ Seit dem 1. Januar 2025 müssen alle Stromlieferanten einen dynamischen Tarif an
 ## Für wen sich ein dynamischer Stromtarif lohnt
 
 Das hängt davon ab, wie viel Verbrauch Sie in günstige Stunden verschieben können. Das geht zum Beispiel beim Laden eines E-Autos, mit einer Wärmepumpe und mit einem Speicher. Haben Sie wenig Haushaltsstrom und keinen Verbrauch zu verschieben (kein E-Auto, keine Wärmepumpe, keinen Speicher), ist das Sparpotenzial gering.
+
+::: diagram
+type: price-day
+caption: Der Preis des dynamischen Tarifs folgt dem Börsenstrompreis. Wer Verbrauch in günstige Stunden verschiebt, kann sparen.
+:::
 
 Diese Risiken gehören dazu:
 
@@ -78,4 +97,4 @@ Die Einspeisevergütung für Solarstrom zahlt der Netzbetreiber, in monatlichen 
 
 ## Gesetze ändern sich
 
-Die Angaben stammen aus den Quellen unten, Stand 28.11.2026. Aktuelle Regeln und Beträge nennt die Bundesnetzagentur. Ob ein dynamischer Tarif zu Ihrem Haus passt, können Sie bei uns prüfen.
+Die Angaben stammen aus den Quellen unten, Stand 12.12.2026. Aktuelle Regeln und Beträge nennt die Bundesnetzagentur. Ob ein dynamischer Tarif zu Ihrem Haus passt, können Sie bei uns prüfen.
