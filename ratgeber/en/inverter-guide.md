@@ -89,4 +89,4 @@ Since 1 January 2024, a storage that draws more than 4.2 kW from the grid falls 
 
 ## Devices and laws change
 
-The information comes from the sources above, as of 12 December 2026. New devices and new rules can change it. Whether and how a storage suits your house, you can check with us.
+The information comes from the sources below, as of 12 December 2026. New devices and new rules can change it. Whether and how a storage suits your house, you can check with us.
