@@ -89,4 +89,4 @@ Ein Speicher mit mehr als 4,2 kW Netzbezug fällt seit dem 1. Januar 2024 unter 
 
 ## Geräte und Gesetze ändern sich
 
-Die Angaben stammen aus den Quellen oben, Stand 12.12.2026. Neue Geräte und neue Regeln können sie ändern. Ob und wie ein Speicher zu Ihrem Haus passt, können Sie bei uns prüfen.
+Die Angaben stammen aus den unten genannten Quellen, Stand 12.12.2026. Neue Geräte und neue Regeln können sie ändern. Ob und wie ein Speicher zu Ihrem Haus passt, können Sie bei uns prüfen.
