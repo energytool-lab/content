@@ -1,12 +1,12 @@
 {
   "catalog_schema_version": "1",
-  "snapshot_date": "2026-11-25",
+  "snapshot_date": "2026-12-25",
   "source_system": "Notion",
   "source_page_name": null,
   "files": {
-    "speicher.csv": "2e3e1f9f6c39be915fb09b4ed5ed77e4f839de582eab19456cc4b246797f8c70",
+    "speicher.csv": "6bf332fd2650a5e6fe8c9a8d4fa84ad15c7f49e1e642dbf57a206590512dab7d",
     "module.csv": "6a0ba0ac8bd837661eeb3cf90ebf9b2a1197598fa216249fae74195d96e952a4",
-    "wechselrichter.csv": "07a6ded60f8e97945610ce53f65f3b8d4ed60481382a6d386b8900b3dcf9e92c",
+    "wechselrichter.csv": "b76ae744eb2dae5aeb28afb156f87b5ec3a59d082986d57b0a0f276b6597ee69",
     "zubehoer.csv": "8eb7224a5650c386e31fdfd605547fa2e08446dec43976a139d0ac9ea306d0ee",
     "fixkosten.csv": "e21408a3e53afa47d338158c97a3748cf47fd84dd9de4c7b2639da29cad4cb4d",
     "zaehlerschrank_stufen.csv": "5158822febdc2028735d44ad94f1b43b1fa472dec136e20571d14efb623e57be",
@@ -22,6 +22,7 @@
     "Alfen",
     "Audi",
     "BMW",
+    "BYD",
     "Balkonstrom",
     "Cupra",
     "E3/DC",
@@ -31,6 +32,7 @@
     "Huawei",
     "KEBA",
     "Kleines Kraftwerk",
+    "Kostal",
     "LONGi",
     "MENNEKES",
     "MINI",
@@ -65,6 +67,7 @@
     "2026-11-25: Export aus den Notion-Tabellen „… (geprüft)“ mit backend/scripts/export_catalog_from_notion.py: speicher.csv, wechselrichter.csv, module.csv, zubehoer.csv, fixkosten.csv, zaehlerschrank_stufen.csv, steckersolar.csv, wallboxen.csv, fahrzeuge.csv sind neu geschrieben (Spalte „Intern“ nicht exportiert, Fixkosten-Zeilen mit Status „raus“ übersprungen, erlaubte Hersteller aus der Tabelle „Hersteller“, Prüfsummen und Stand neu); preisbestandteile.csv ist unverändert.",
     "2026-12-06: hersteller.csv neu, einmal aus der Notion-Tabelle „Hersteller“ übernommen (Name, Herstellerseite, Datenblatt-Seite, Garantiebedingungen, Ansprechpartner-Seite, Shop-Domains; Stand 06.12.2026), Issue energytool-lab/energieberatungstool#1205. Die Notion-Tabelle liegt seitdem nur noch im Archiv; die Datei ist die Liste der Hersteller-Domains für die Recherche-Läufe (energytool-lab/steuerzentrale, runner/egress/hersteller_hosts.py). Gerechnet wird mit ihr nicht.",
     "2026-12-22: hersteller.csv: BYD, Enphase, SAX Power und SMA als Hersteller für Speicher zum Nachrüsten ergänzt, dazu vier Shops (basic-solar.de, photovoltaik-shop.com, photovoltaik4all.de, memodo.de) als Quellen für die Recherche. Noch keine Produkte und keine Preise; alle anderen Zellen sind unverändert.",
-    "2026-12-24: hersteller.csv um Kostal ergänzt (Herstellerseite, Datenblatt PLENTICORE G3, dieselben vier Shops wie am 2026-12-22), damit die Recherche einen Wechselrichter für die BYD Battery-Box HVM+ findet. Noch keine Produkte und keine Preise; alle anderen Zeilen sind unverändert."
+    "2026-12-24: hersteller.csv um Kostal ergänzt (Herstellerseite, Datenblatt PLENTICORE G3, dieselben vier Shops wie am 2026-12-22), damit die Recherche einen Wechselrichter für die BYD Battery-Box HVM+ findet. Noch keine Produkte und keine Preise; alle anderen Zeilen sind unverändert.",
+    "2026-12-25: Neue Speicher BYD Battery-Box HVM+ (6 Größen, Recherche #1582, Prüfung #1595) und neue Wechselrichter Kostal PLENTICORE G3 (9 Größen, Recherche #1598, Prüfung #1602), beide Recherchen am 2026-12-24. Technische Werte mit den Datenblättern verglichen von Paul (Prüflos PL-39, 2026-12-25). Preise aus Recherche und Prüfung, nicht von Paul geprüft; Preisquellen im Pull Request. Alle anderen Zellen sind unverändert."
   ]
 }
